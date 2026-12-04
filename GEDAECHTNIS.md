@@ -2,7 +2,7 @@
 Stand: 2026-12-04
 
 ## Über mich
-- Name: Keva
+- Spitzname: Keva (so möchte ich angesprochen werden)
 
 ## Vorlieben
 - Antworten auf Deutsch, knapp, Ergebnis zuerst.
